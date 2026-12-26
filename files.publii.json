@@ -1,0 +1,237 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "4e9b72043a7750f78bdc84b1a93a41be"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "5f217bf8efc373cba7cbe3cc915c67ce"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "9b02a974ddb182516a41734026b76985"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "7e7780e1d650c47f332874d0585b2989"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "548663b90e1600fd2c2dd54433d04b71"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/jacky-muturi",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/jacky-muturi/index.html",
+        "type": "file",
+        "md5": "dc7824d28acb300007662df23c8ab222"
+    },
+    {
+        "path": "becoming-dysgenic-in-body-and-spirit",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/becoming-dysgenic-in-body-and-spirit/index.html",
+        "type": "file",
+        "md5": "23111d166fabb102420d30ccf5b665f8"
+    },
+    {
+        "path": "before-you-lecture-black-people-about-leftism-four-questions-non-black-leftists-should-ask-themselves",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/before-you-lecture-black-people-about-leftism-four-questions-non-black-leftists-should-ask-themselves/index.html",
+        "type": "file",
+        "md5": "2d9165b85fd16443ffa029bfb43bfe75"
+    },
+    {
+        "path": "bring-back-the-mothers-and-their-children",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/bring-back-the-mothers-and-their-children/index.html",
+        "type": "file",
+        "md5": "17611c7cc6cf5eb08e14851b559d1074"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "3915810c2e459d5d4bc22a321d6562c1"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "c7d7f2518ad7a906c5b4ed433ba8ac97"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "62a1c1f1c959542a69e8639101de8134"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/grip-flower.jpg",
+        "type": "file",
+        "md5": "6c3560c92f00fa1bbada3e2a554a3332"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/grip-flower-2xl.jpg",
+        "type": "file",
+        "md5": "657b5d357fa68adb6e8c1ee47db7b4c1"
+    },
+    {
+        "path": "/media/website/responsive/grip-flower-lg.jpg",
+        "type": "file",
+        "md5": "657b5d357fa68adb6e8c1ee47db7b4c1"
+    },
+    {
+        "path": "/media/website/responsive/grip-flower-md.jpg",
+        "type": "file",
+        "md5": "657b5d357fa68adb6e8c1ee47db7b4c1"
+    },
+    {
+        "path": "/media/website/responsive/grip-flower-sm.jpg",
+        "type": "file",
+        "md5": "3284c26e2086aabfa0e73cbaf183aaec"
+    },
+    {
+        "path": "/media/website/responsive/grip-flower-xl.jpg",
+        "type": "file",
+        "md5": "657b5d357fa68adb6e8c1ee47db7b4c1"
+    },
+    {
+        "path": "/media/website/responsive/grip-flower-xs.jpg",
+        "type": "file",
+        "md5": "0383500c424b94e072ef1a994fad509d"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "ec26947a34822903e0850b0372459c16"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "a33568d9ffe4d50ddf641b54bd5dacaf"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "249a35a9553601f41538732f1dfe9b9a"
+    },
+    {
+        "path": "the-radicle-futures",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/the-radicle-futures/index.html",
+        "type": "file",
+        "md5": "9460c8f679fb075d87590d41024ecbaa"
+    },
+    {
+        "path": "what-is-heaven-in-the-age-of-opression",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/what-is-heaven-in-the-age-of-opression/index.html",
+        "type": "file",
+        "md5": "ba78ef7d23ac2832372743a48ed4280f"
+    },
+    {
+        "path": "whose-interest-ebola-and-the-shadow-of-whiteness-in-kenya",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/whose-interest-ebola-and-the-shadow-of-whiteness-in-kenya/index.html",
+        "type": "file",
+        "md5": "e44b68ee3a53ea683e48b501e53d154c"
+    }
+]
